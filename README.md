@@ -6,6 +6,8 @@ Paste captions, pick a style, export a WebM you can overlay on any video.
 Everything runs locally in your browser. There is also an agent skill, so
 Claude Code / Codex / Cursor can turn a transcript into a caption video for you.
 
+**▶ [Try the live demo](https://lordsutan.github.io/captionpop/)** — no install, demo captions preloaded.
+
 ## Quick start
 
 Open `index.html` in a browser. That's it — the demo captions are already loaded.
