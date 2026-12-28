@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "cues": [
+    {
+      "start": 0,
+      "end": 2.2,
+      "text": "Stop scrolling. Watch the words.",
+      "words": [
+        {
+          "word": "Stop",
+          "start": 0,
+          "end": 0.333
+        },
+        {
+          "word": "scrolling.",
+          "start": 0.333,
+          "end": 1.067
+        },
+        {
+          "word": "Watch",
+          "start": 1.067,
+          "end": 1.467
+        },
+        {
+          "word": "the",
+          "start": 1.467,
+          "end": 1.733
+        },
+        {
+          "word": "words.",
+          "start": 1.733,
+          "end": 2.2
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 4.6,
+      "text": "Every word pops exactly on time.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 2.2,
+          "end": 2.636
+        },
+        {
+          "word": "word",
+          "start": 2.636,
+          "end": 3
+        },
+        {
+          "word": "pops",
+          "start": 3,
+          "end": 3.364
+        },
+        {
+          "word": "exactly",
+          "start": 3.364,
+          "end": 3.945
+        },
+        {
+          "word": "on",
+          "start": 3.945,
+          "end": 4.164
+        },
+        {
+          "word": "time.",
+          "start": 4.164,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "start": 4.6,
+      "end": 7,
+      "text": "One HTML file. No build step.",
+      "words": [
+        {
+          "word": "One",
+          "start": 4.6,
+          "end": 4.92
+        },
+        {
+          "word": "HTML",
+          "start": 4.92,
+          "end": 5.32
+        },
+        {
+          "word": "file.",
+          "start": 5.32,
+          "end": 5.8
+        },
+        {
+          "word": "No",
+          "start": 5.8,
+          "end": 6.04
+        },
+        {
+          "word": "build",
+          "start": 6.04,
+          "end": 6.52
+        },
+        {
+          "word": "step.",
+          "start": 6.52,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "start": 7,
+      "end": 9.4,
+      "text": "Paste your SRT and export WebM.",
+      "words": [
+        {
+          "word": "Paste",
+          "start": 7,
+          "end": 7.45
+        },
+        {
+          "word": "your",
+          "start": 7.45,
+          "end": 7.825
+        },
+        {
+          "word": "SRT",
+          "start": 7.825,
+          "end": 8.125
+        },
+        {
+          "word": "and",
+          "start": 8.125,
+          "end": 8.425
+        },
+        {
+          "word": "export",
+          "start": 8.425,
+          "end": 8.95
+        },
+        {
+          "word": "WebM.",
+          "start": 8.95,
+          "end": 9.4
+        }
+      ]
+    }
+  ]
+}

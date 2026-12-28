@@ -1,0 +1,1 @@
+{"description":"Word-by-word animated captions from SRT/VTT. One HTML file, no build step, export WebM. Agent skill included.","engines":{"node":">=18"},"license":"MIT","name":"captionpop","scripts":{"check":"node tools/srt2json.mjs --check examples/demo.srt","serve":"python3 -m http.server 8000","test":"node --test"},"type":"module","version":"0.1.0"}

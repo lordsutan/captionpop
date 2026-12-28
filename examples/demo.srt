@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,200
+Stop scrolling. Watch the words.
+
+2
+00:00:02,200 --> 00:00:04,600
+Every word pops exactly on time.
+
+3
+00:00:04,600 --> 00:00:07,000
+One HTML file. No build step.
+
+4
+00:00:07,000 --> 00:00:09,400
+Paste your SRT and export WebM.
